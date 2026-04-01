@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Mi Primer Proyecto Android",
+    "slug": "mi-primer-proyecto-android",
+    "version": "1.0.0",
+    "orientation": "default",
+    "scheme": "miproyecto",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/background.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#42A5F5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tuusuario.miprimerproyecto"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#42A5F5"
+      },
+      "package": "com.tuusuario.miprimerproyecto",
+      "supportedAbis": ["armeabi-v7a", "arm64-v8a", "x86", "x86_64"]
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-router", "expo-localization"]
+  }
+}
